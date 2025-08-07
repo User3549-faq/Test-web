@@ -1,0 +1,16 @@
+body{
+	background-image:url("invoice background.avif");
+	background-position:center;
+	background-repeat:no-repeat;
+	background-color:orange;
+}
+
+div{
+	margin:auto;
+	text-align:center;
+}
+
+h1{
+	text-align:center;
+	font-family:"lemon milk","lemon milk bold";
+}
